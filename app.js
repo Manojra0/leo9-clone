@@ -6,13 +6,10 @@ export default function App() {
 
   return (
     <div className="font-sans">
-      {/* Navbar */}
       <nav className="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md shadow-sm">
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between h-16">
-          {/* Logo */}
           <div className="text-2xl font-bold text-gray-800">Leo9 Clone</div>
 
-          {/* Desktop Menu */}
           <div className="hidden md:flex space-x-8 text-gray-700 font-medium">
             <a href="#" className="hover:text-black transition">Home</a>
             <a href="#" className="hover:text-black transition">Services</a>
@@ -21,7 +18,6 @@ export default function App() {
             <a href="#" className="hover:text-black transition">Contact</a>
           </div>
 
-          {/* Mobile Hamburger */}
           <button
             className="md:hidden text-gray-700"
             onClick={() => setMenuOpen(!menuOpen)}
@@ -30,7 +26,6 @@ export default function App() {
           </button>
         </div>
 
-        {/* Mobile Menu */}
         {menuOpen && (
           <div className="md:hidden bg-white px-6 pb-4 space-y-2">
             <a href="#" className="block hover:text-black transition">Home</a>
@@ -42,7 +37,6 @@ export default function App() {
         )}
       </nav>
 
-      {/* Hero Section */}
       <section className="h-screen flex flex-col justify-center items-center bg-gradient-to-br from-blue-50 to-purple-100 text-center px-6">
         <motion.h1
           initial={{ opacity: 0, y: -30 }}
@@ -72,7 +66,6 @@ export default function App() {
         </motion.a>
       </section>
 
-      {/* Optional Extra Sections */}
       <section id="services" className="py-20 bg-white text-center">
         <h2 className="text-4xl font-bold mb-6">Our Services</h2>
         <p className="max-w-2xl mx-auto text-gray-600">
@@ -108,3 +101,4 @@ export default function App() {
     </div>
   );
 }
+
